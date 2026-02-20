@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Contact - Test rapide</title>
+  </head>
+
+  <body>
+    <header>
+      <div class="logo">
+        <a href="index.html"
+          ><img src="img/Portofolio.svg" alt="Logo du site"
+        /></a>
+      </div>
+      <nav>
+        <ul>
+          <li>
+            <a href="index.html"><i class="fas fa-home"></i> Accueil</a>
+          </li>
+          <li>
+            <a href="projects.html"
+              ><i class="fas fa-folder-open"></i> Projets</a
+            >
+          </li>
+          <li>
+            <a href="skills.html"><i class="fas fa-brain"></i> Compétences</a>
+          </li>
+
+          <li>
+            <a href="contact.html" class="active"
+              ><i class="fas fa-envelope"></i> Nous contacter</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <h1>Nous contacter</h1>
+
+      <div class="contact-top">
+        <div class="contact-info">
+          <h2>Coordonnées</h2>
+          <p><i class="fas fa-map-marker-alt"></i> Université des Alpha</p>
+          <p><i class="fas fa-city"></i> Quebec, levis</p>
+          <p><i class="fas fa-phone"></i> +224 620 00 00 00</p>
+          <p><i class="fas fa-envelope"></i> Alpha@ugancampus.org</p>
+        </div>
+
+        <div class="map-section">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3947.583845278289!2d-13.6828342!3d9.5372895!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xfc1f0d2f5a8e0a2b%3A0x400c5d8b8a8a8a8a!2sUniversit%C3%A9%20Gamal%20Abdel%20Nasser!5e0!3m2!1sfr!2sgn!4v1712345678901!5m2!1sfr!2sgn"
+            allowfullscreen=""
+            loading="lazy"
+          >
+          </iframe>
+        </div>
+      </div>
+
+      <!-- Formulaire en dessous -->
+      <div class="contact-form">
+        <h2>Envoyez-nous un message</h2>
+        <form action="merci.html">
+          <div class="form-group">
+            <label for="name">Nom *</label>
+            <input type="text" id="name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email *</label>
+            <input type="email" id="email" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message *</label>
+            <textarea id="message" rows="4" required></textarea>
+          </div>
+          <button type="submit">Envoyer</button>
+        </form>
+      </div>
+    </main>
+    <footer>
+      <div class="footer-container">
+        <div class="footer-newsletter">
+          <h3>📧 Newsletter</h3>
+          <p>Restez informé de nos nouveautés</p>
+          <form action="merci.html">
+            <input type="email" placeholder="Votre email" required />
+            <button type="submit">
+              <i class="fas fa-paper-plane"></i> S'abonner
+            </button>
+          </form>
+        </div>
+        <div class="footer-social">
+          <h3>🌐 Suivez-nous</h3>
+          <div class="social-icons">
+            <a href="https://facebook.com" target="_blank" title="Facebook"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a href="https://twitter.com" target="_blank" title="Twitter"
+              ><i class="fab fa-twitter"></i
+            ></a>
+            <a href="https://linkedin.com" target="_blank" title="LinkedIn"
+              ><i class="fab fa-linkedin-in"></i
+            ></a>
+            <a href="https://instagram.com" target="_blank" title="Instagram"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="https://github.com" target="_blank" title="GitHub"
+              ><i class="fab fa-github"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Portfolio - Tous droits réservés | Réalisé avec ❤️</p>
+      </div>
+    </footer>
+  </body>
+</html>

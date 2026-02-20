@@ -1,0 +1,1114 @@
+body {
+    font-family: Arial, sans-serif;
+    /* Police simple et lisible */
+    margin: 0;
+    /* Enleve les marges par defaut du navigateur */
+    padding: 0;
+    /* Enleve les espacements par defaut */
+    background: #f5f5f5;
+    /* Fond gris tres clair pour tout le site */
+    color: #333;
+    /* Couleur de texte gris fonce */
+}
+
+/* Zone de contenu principale */
+main {
+    max-width: 1200px;
+    /* Largeur maximum pour ne pas etirer trop sur grand ecran */
+    margin: 2rem auto;
+    /* 2rem en haut et bas, centre horizontalement */
+    padding: 0 1.5rem;
+    /* Espace sur les cotes */
+}
+
+/* Titre principal de page */
+h1 {
+    text-align: center;
+    /* Centre le titre */
+    margin-bottom: 2rem;
+    /* Espace de 2rem sous le titre */
+    font-size: 2rem;
+    /* Taille de 32px */
+    color: #222;
+    /* Noir presque pur */
+}
+
+/* 2. HEADER - EN-TETE DU SITE*/
+
+header {
+    display: flex;
+    /* Place logo et menu sur la meme ligne */
+    justify-content: space-between;
+    /* Logo a gauche, menu a droite */
+    align-items: center;
+    /* Centre verticalement */
+    padding: 20px;
+    /* Espace interieur */
+    background-color: #f8f8f8;
+    /* Fond gris clair */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    /* Ombre legere sous le header */
+}
+
+/* Logo */
+.logo img {
+    width: 80px;
+    /* Largeur fixe du logo */
+    height: auto;
+    /* Hauteur automatique pour garder les proportions */
+    /* arrondir la bordure*/
+    border-radius: 10px;
+    /*rendre le fond un peu opaque  */
+    opacity: 0.8;
+
+}
+
+/* Menu de navigation */
+nav ul {
+    list-style: none;
+    /* Enleve les puces de la liste */
+    display: flex;
+    /* Place les liens en ligne */
+    margin: 0;
+    padding: 0;
+    gap: 25px;
+    /* Espace de 25px entre chaque lien */
+}
+
+/* Liens du menu */
+nav a {
+    text-decoration: none;
+    /* Pas de soulignement */
+    color: #333;
+    /* Texte gris fonce */
+    font-weight: bold;
+    /* Texte en gras */
+    padding: 8px 16px;
+    /* Espace interieur forme de bouton */
+    border-radius: 5px;
+    /* Coins arrondis */
+    transition: background-color 0.3s, color 0.3s;
+    /* Animation douce au survol */
+}
+
+/* Lien au survol */
+nav a:hover {
+    background-color: #007BFF;
+    /* Fond bleu */
+    color: white;
+    /* Texte blanc */
+}
+
+/* Lien de la page active */
+nav a.active {
+    background-color: #28a745;
+    /* Fond vert pour indiquer la page courante */
+    color: white;
+}
+
+/* Espace entre icone et texte dans les liens */
+nav a i {
+    margin-right: 8px;
+}
+
+/*
+   3. PAGE ACCUEIL - SECTION ETUDIANTS*/
+
+/* Container principal de la section etudiants */
+.student-section {
+    padding: 2rem;
+    /* Espace interieur */
+    max-width: 1200px;
+    /* Largeur maximum */
+    margin: 0 auto;
+    /* Centre la section */
+}
+
+/* Carte individuelle pour un etudiant */
+.student-card {
+    display: flex;
+    /* Place info et galerie cote a cote */
+    align-items: center;
+    /* Aligne verticalement au centre */
+    gap: 30px;
+    /* Espace entre info et galerie */
+    margin-bottom: 3rem;
+    /* Espace entre chaque carte */
+    padding: 1.5rem;
+    /* Espace interieur */
+    border: 1px solid #eee;
+    /* Bordure gris tres clair */
+    border-radius: 10px;
+    /* Coins arrondis */
+    background: #fafafa;
+    /* Fond blanc casse */
+}
+
+/* Partie informations textuelles */
+.student-info {
+    flex: 1;
+    /* Prend 50 pourcent de espace */
+}
+
+.student-info h2 {
+    margin-bottom: 0.8rem;
+    /* Espace sous le nom */
+    color: #222;
+    /* Noir fonce */
+}
+
+.student-info p {
+    line-height: 1.6;
+    /* Espacement entre les lignes */
+    color: #555;
+    /* Gris moyen */
+}
+
+/* Galerie de photos */
+.student-gallery {
+    flex: 1;
+    /* Prend 50 pourcent de espace */
+    max-width: 300px;
+    /* Largeur maximum */
+    position: relative;
+    /* Pour positionner les boutons */
+    text-align: center;
+}
+
+/* Image de etudiant */
+.student-gallery img {
+    width: 100%;
+    /* Prend toute la largeur */
+    height: 250px;
+    /* Hauteur fixe */
+    object-fit: cover;
+    /* Recadre image sans deformer */
+    border-radius: 8px;
+    /* Coins arrondis */
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    /* Ombre legere */
+}
+
+/* Container des boutons de navigation photo */
+.gallery-nav {
+    margin-top: 10px;
+    /* Espace au dessus des boutons */
+}
+
+/* Boutons fleches de navigation */
+.gallery-nav button {
+    background: #333;
+    /* Fond gris fonce */
+    color: white;
+    /* Texte blanc */
+    border: none;
+    /* Pas de bordure */
+    width: 30px;
+    /* Largeur fixe */
+    height: 30px;
+    /* Hauteur fixe pour cercle */
+    border-radius: 50%;
+    /* Forme circulaire */
+    margin: 0 5px;
+    /* Espace entre les boutons */
+    cursor: pointer;
+    /* Curseur en main */
+}
+
+/* page skill*/
+/* ===== STYLES SPÉCIFIQUES À LA PAGE COMPÉTENCES ===== */
+
+/* Section principale des compétences */
+.skills-page {
+    padding: 3rem 1.5rem;
+    /* Espace intérieur : 3rem en haut/bas, 1.5rem gauche/droite */
+    max-width: 1200px;
+    /* Largeur maximum pour ne pas s'étirer sur grand écran */
+    margin: 0 auto;
+    /* Centre la section horizontalement */
+}
+
+/* Titre principal de la page */
+.skills-page h1 {
+    text-align: center;
+    /* Centre le titre */
+    font-size: 2.5rem;
+    /* Grande taille : 2.5 × 16px = 40px */
+    color: #222;
+    /* Noir foncé */
+    margin-bottom: 1rem;
+    /* Espace de 1rem (16px) sous le titre */
+}
+
+/* Sous-titre / description de la page */
+.skills-page .intro-text {
+    text-align: center;
+    /* Centre le texte */
+    max-width: 700px;
+    /* Largeur maximum pour lisibilité */
+    margin: 0 auto 3rem;
+    /* Centre + espace de 3rem en bas */
+    font-size: 1.1rem;
+    /* Légèrement plus grand que normal */
+    color: #555;
+    /* Gris moyen */
+    line-height: 1.6;
+    /* Espacement entre les lignes */
+}
+
+/* ===== SECTION PAR ÉTUDIANT ===== */
+
+.student-skills {
+    margin-bottom: 4rem;
+    /* Espace de 4rem (64px) entre chaque étudiant */
+    padding: 2rem;
+    /* Espace intérieur de 2rem */
+    background-color: #f9fafb;
+    /* Fond gris très clair */
+    border-radius: 12px;
+    /* Coins arrondis de 12px */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    /* Ombre légère pour donner de la profondeur */
+}
+
+/* Nom de l'étudiant */
+.student-skills h2 {
+    text-align: center;
+    /* Centre le nom */
+    font-size: 2rem;
+    /* Taille : 2 × 16px = 32px */
+    color: #007BFF;
+    /* Bleu pour différencier */
+    margin-bottom: 0.5rem;
+    /* Petit espace sous le nom */
+}
+
+/* Rôle/titre de l'étudiant */
+.student-skills .student-role {
+    text-align: center;
+    /* Centre le texte */
+    font-size: 1rem;
+    /* Taille normale */
+    color: #666;
+    /* Gris moyen */
+    margin-bottom: 2rem;
+    /* Espace de 2rem avant les compétences */
+    font-style: italic;
+    /* Texte en italique */
+}
+
+/* ===== GRILLE DES COMPÉTENCES ===== */
+
+.skills-grid {
+    display: grid;
+    /* Active CSS Grid pour créer une grille */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    /* Colonnes qui s'adaptent automatiquement :
+               - repeat : répète le motif
+               - auto-fit : crée autant de colonnes que possible
+               - minmax(300px, 1fr) : chaque colonne fait minimum 300px, maximum 1 fraction */
+    gap: 2rem;
+    /* Espace de 2rem (32px) entre chaque carte de compétence */
+}
+
+/* CARTE DE COMPETENCE  */
+
+.skill-card {
+    background: white;
+    /* Fond blanc pour contraster avec le fond gris */
+    border-radius: 12px;
+    /* Coins arrondis */
+    padding: 2rem;
+    /* Espace intérieur de 2rem (32px) */
+    text-align: center;
+    /* Centre tout le contenu */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    /* Ombre légère */
+    transition: all 0.3s ease;
+    /* Animation douce sur tous les changements */
+    border: 2px solid transparent;
+    /* Bordure invisible par défaut */
+}
+
+/* Effet au survol de la carte */
+.skill-card:hover {
+    transform: translateY(-8px);
+    /* Monte la carte de 8px vers le haut */
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+    /* Ombre plus prononcée */
+    border-color: #007BFF;
+    /* Bordure bleue apparaît */
+}
+
+/*ICÔNE / LOGO DE LA COMPÉTENCE  */
+
+.skill-icon {
+    width: 100%;
+    /* Prend toute la largeur du conteneur */
+    height: 120px;
+    /* Hauteur fixe pour aligner toutes les icônes */
+    display: flex;
+    /* Active Flexbox */
+    align-items: center;
+    /* Centre verticalement */
+    justify-content: center;
+    /* Centre horizontalement */
+    margin-bottom: 1.5rem;
+    /* Espace de 1.5rem sous l'icône */
+}
+
+/* Image du logo de la compétence */
+.skill-icon img {
+    max-width: 100px;
+    /* Largeur maximum de 100px */
+    max-height: 100px;
+    /* Hauteur maximum de 100px */
+    object-fit: contain;
+    /* Garde les proportions de l'image */
+    /* L'image reste entière, pas de déformation */
+}
+
+/* Si vous utilisez Font Awesome au lieu d'images */
+.skill-icon i {
+    font-size: 5rem;
+    /* Très grande icône : 5 × 16px = 80px */
+    color: #007BFF;
+    /* Couleur bleue */
+}
+
+/*  NOM DE LA COMPETENCE*/
+
+.skill-card h3 {
+    font-size: 1.5rem;
+    /* Taille : 1.5 × 16px = 24px */
+    color: #1a202c;
+    /* Noir foncé */
+    margin-bottom: 1rem;
+    /* Espace de 1rem sous le nom */
+    font-weight: 700;
+    /* Très gras */
+}
+
+/*  NIVEAU DE COMPETENCE  */
+
+.skill-level {
+    display: inline-block;
+    /* Se comporte comme un bloc mais reste en ligne */
+    padding: 0.5rem 1.2rem;
+    /* Espace intérieur : 0.5rem haut/bas, 1.2rem gauche/droite */
+    border-radius: 20px;
+    /* Coins très arrondis (forme de pilule) */
+    font-size: 0.9rem;
+    /* Légèrement plus petit */
+    font-weight: 600;
+    /* Semi-gras */
+    margin-bottom: 1rem;
+    /* Espace de 1rem en bas */
+}
+
+/* Niveau Debutant - Vert clair */
+.skill-level.beginner {
+    background-color: #d4edda;
+    /* Fond vert très clair */
+    color: #155724;
+    /* Texte vert foncé */
+    border: 1px solid #c3e6cb;
+    /* Bordure verte */
+}
+
+/* Niveau Intermediaire - Bleu clair */
+.skill-level.intermediate {
+    background-color: #d1ecf1;
+    /* Fond bleu très clair */
+    color: #0c5460;
+    /* Texte bleu foncé */
+    border: 1px solid #bee5eb;
+    /* Bordure bleue */
+}
+
+/* Niveau Avancé - Orange clair */
+.skill-level.advanced {
+    background-color: #fff3cd;
+    /* Fond orange très clair */
+    color: #856404;
+    /* Texte orange foncé */
+    border: 1px solid #ffeeba;
+    /* Bordure orange */
+}
+
+/* ===== DESCRIPTION DE LA COMPÉTENCE ===== */
+
+.skill-card p {
+    font-size: 1rem;
+    /* Taille normale */
+    color: #555;
+    /* Gris moyen */
+    line-height: 1.6;
+    /* Espacement entre les lignes */
+    margin: 0;
+    /* Pas de marge supplémentaire */
+}
+
+/* ===== LIGNE DE SÉPARATION ENTRE ÉTUDIANTS ===== */
+
+.student-separator {
+    border: none;
+    /* Enlève la bordure par défaut */
+    border-top: 2px solid #e0e0e0;
+    /* Ligne de 2px en haut, gris clair */
+    margin: 3rem auto;
+    /* 3rem en haut/bas, centré horizontalement */
+    width: 80%;
+    /* Prend 80% de la largeur */
+    max-width: 800px;
+    /* Largeur maximum de 800px */
+}
+
+/* TABLETTE  */
+
+@media (max-width: 768px) {
+
+    /* Réduit le padding de la page */
+    .skills-page {
+        padding: 2rem 1rem;
+    }
+
+    /* Réduit la taille du titre principal */
+    .skills-page h1 {
+        font-size: 2rem;
+        /* 32px au lieu de 40px */
+    }
+
+    /* Réduit le padding des sections étudiants */
+    .student-skills {
+        padding: 1.5rem;
+        margin-bottom: 3rem;
+    }
+
+    /* Réduit la taille du nom de l'étudiant */
+    .student-skills h2 {
+        font-size: 1.7rem;
+
+    }
+
+    /* Ajuste la grille pour 1 colonne sur petit écran */
+    .skills-grid {
+        grid-template-columns: 1fr;
+        /* 1 seule colonne */
+        gap: 1.5rem;
+        /* Réduit l'espace entre les cartes */
+    }
+
+    /* Réduit la hauteur de l'icône */
+    .skill-icon {
+        height: 100px;
+        /* 100px au lieu de 120px */
+    }
+
+    .skill-icon img {
+        max-width: 80px;
+        /* 80px au lieu de 100px */
+        max-height: 80px;
+    }
+}
+
+/* ===== RESPONSIVE - SMARTPHONE (≤ 480px) ===== */
+
+@media (max-width: 480px) {
+
+    /* Encore moins de padding */
+    .skills-page {
+        padding: 1.5rem 0.8rem;
+    }
+
+    /* Titre encore plus petit */
+    .skills-page h1 {
+        font-size: 1.7rem;
+        /* 27.2px */
+    }
+
+    /* Texte d'intro plus petit */
+    .skills-page .intro-text {
+        font-size: 1rem;
+        /* Taille normale */
+    }
+
+    /* Sections étudiants plus compactes */
+    .student-skills {
+        padding: 1.2rem;
+        margin-bottom: 2rem;
+    }
+
+    /* Nom de l'étudiant plus petit */
+    .student-skills h2 {
+        font-size: 1.5rem;
+        /* 24px */
+    }
+
+    /* Cartes de compétences plus compactes */
+    .skill-card {
+        padding: 1.5rem;
+    }
+
+    /* Nom de compétence plus petit */
+    .skill-card h3 {
+        font-size: 1.3rem;
+        /* 20.8px */
+    }
+
+    /* Icône plus petite */
+    .skill-icon {
+        height: 80px;
+    }
+
+    .skill-icon img {
+        max-width: 60px;
+        max-height: 60px;
+    }
+
+    /* Badge de niveau plus petit */
+    .skill-level {
+        font-size: 0.85rem;
+        padding: 0.4rem 1rem;
+    }
+}
+
+/* Bouton au survol */
+.gallery-nav button:hover {
+    background: #555;
+    /* Gris plus clair au survol */
+}
+
+/*4. PAGE CONTACT */
+
+/* Ligne du haut avec adresse a gauche et carte a droite */
+.contact-top {
+    display: flex;
+    /* Place les deux sections cote a cote */
+    gap: 2rem;
+    /* Espace entre adresse et carte */
+    margin-bottom: 2rem;
+    /* Espace sous cette section */
+}
+
+/* Section informations de contact comme adresse et telephone */
+.contact-info {
+    flex: 1;
+    /* Prend 1 sur 3 de espace */
+    background: white;
+    /* Fond blanc */
+    padding: 1.5rem;
+    /* Espace interieur */
+    border-radius: 8px;
+    /* Coins arrondis */
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    /* Ombre legere */
+}
+
+/* Section carte Google Maps */
+.map-section {
+    flex: 2;
+    /* Prend 2 sur 3 de espace plus large */
+    border-radius: 8px;
+    /* Coins arrondis */
+    overflow: hidden;
+    /* Cache les debordements */
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    /* Ombre legere */
+}
+
+/* Carte Google Maps integree */
+.map-section iframe {
+    width: 100%;
+    /* Prend toute la largeur */
+    height: 300px;
+    /* Hauteur fixe */
+    border: none;
+    /* Pas de bordure */
+}
+
+/* Formulaire de contact */
+.contact-form {
+    background: white;
+    /* Fond blanc */
+    padding: 2rem;
+    /* Espace interieur */
+    border-radius: 8px;
+    /* Coins arrondis */
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    /* Ombre legere */
+}
+
+/* Chaque champ du formulaire */
+.form-group {
+    margin-bottom: 1rem;
+    /* Espace entre chaque champ */
+}
+
+/* Label ou etiquette du champ */
+.form-group label {
+    display: block;
+    /* Force un retour a la ligne */
+    margin-bottom: 0.3rem;
+    /* Espace sous le label */
+    font-weight: bold;
+    /* Texte en gras */
+}
+
+/* Champs de saisie input et textarea */
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    /* Prend toute la largeur */
+    padding: 0.6rem;
+    /* Espace interieur */
+    border: 1px solid #ccc;
+    /* Bordure grise */
+    border-radius: 4px;
+    /* Coins legerement arrondis */
+}
+
+/* Bouton envoi du formulaire */
+button[type="submit"] {
+    background: #28a745;
+    /* Fond vert */
+    color: white;
+    /* Texte blanc */
+    border: none;
+    /* Pas de bordure */
+    padding: 0.7rem 1.5rem;
+    /* Espace interieur */
+    border-radius: 4px;
+    /* Coins arrondis */
+    cursor: pointer;
+    /* Curseur en main */
+    font-weight: bold;
+    /* Texte en gras */
+    transition: background-color 0.3s;
+    /* Animation douce */
+}
+
+/* Bouton au survol */
+button[type="submit"]:hover {
+    background: #218838;
+    /* Vert plus fonce */
+}
+
+/*  5. PAGE PROJETS*/
+
+/* Section des projets */
+#projet {
+    max-width: 1200px;
+    /* Largeur maximum */
+    margin: 2rem auto;
+    /* Centre la section */
+    padding: 0 1.5rem;
+    /* Espace sur les cotes */
+}
+
+/* Titre de la page projets */
+#projet h1 {
+    text-align: center;
+    margin-bottom: 2.5rem;
+    font-size: 2rem;
+    color: #222;
+}
+
+/* Carte pour un projet */
+#projet article {
+    background: white;
+    /* Fond blanc */
+    border-radius: 10px;
+    /* Coins arrondis */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    /* Ombre legere */
+    padding: 1.5rem;
+    /* Espace interieur */
+    margin-bottom: 2rem;
+    /* Espace entre chaque projet */
+    transition: transform 0.3s, box-shadow 0.3s;
+    /* Animation au survol */
+}
+
+/* Effet au survol carte projet */
+#projet article:hover {
+    transform: translateY(-5px);
+    /* Monte de 5px */
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+    /* Ombre plus prononcee */
+}
+
+/* Image du projet */
+#projet img {
+    width: 100%;
+    /* Prend toute la largeur */
+    height: 200px;
+    /* Hauteur fixe */
+    object-fit: cover;
+    /* Recadre sans deformer */
+    border-radius: 8px;
+    /* Coins arrondis */
+    margin-bottom: 1rem;
+    /* Espace sous image */
+}
+
+/* Titre du projet */
+#projet h2 {
+    margin-bottom: 0.8rem;
+    color: #007BFF;
+    /* Bleu pour le titre */
+}
+
+/* Description du projet */
+#projet p {
+    margin-bottom: 1rem;
+    line-height: 1.6;
+    /* Espacement entre les lignes */
+    color: #555;
+    /* Gris moyen */
+}
+
+/* Bouton voir la video */
+#projet a {
+    display: inline-block;
+    background-color: #e74c3c;
+    /* Fond rouge */
+    color: white;
+    text-decoration: none;
+    /* Pas de soulignement */
+    padding: 0.6rem 1.2rem;
+    /* Espace interieur */
+    border-radius: 6px;
+    /* Coins arrondis */
+    font-weight: bold;
+    transition: background-color 0.3s;
+    /* Animation au survol */
+}
+
+/* Bouton au survol */
+#projet a:hover {
+    background-color: #c0392b;
+    /* Rouge plus fonce */
+}
+
+/* 6. FOOTER - PIED DE PAGE*/
+
+footer {
+    background-color: #f1eded;
+    /* Fond gris clair */
+    color: #333;
+    /* Texte gris fonce */
+    padding: 2rem 1rem;
+    /* Espace interieur */
+    margin-top: auto;
+    /* Pousse le footer en bas */
+    border-top: 1px solid #e0e0e0;
+    /* Ligne de separation en haut */
+}
+
+/* Container principal du footer */
+.footer-container {
+    display: flex;
+    /* Place newsletter et reseaux sociaux cote a cote */
+    justify-content: space-around;
+    /* Espace egal entre les sections */
+    flex-wrap: wrap;
+    /* Passe a la ligne sur petit ecran */
+    gap: 2rem;
+    /* Espace entre les sections */
+    max-width: 1000px;
+    /* Largeur maximum */
+    margin: 0 auto 1.5rem;
+    /* Centre et laisse espace en bas */
+}
+
+/* Titres des sections footer Newsletter et Reseaux sociaux */
+.footer-newsletter h3,
+.footer-social h3 {
+    margin-bottom: 0.6rem;
+    font-size: 1.2rem;
+    color: #222;
+}
+
+/* Texte sous le titre Newsletter */
+.footer-newsletter p {
+    margin-bottom: 1rem;
+    color: #666;
+    font-size: 0.95rem;
+}
+
+/* Formulaire newsletter */
+.footer-newsletter form {
+    display: flex;
+    flex-direction: column;
+    /* Empile input et bouton verticalement */
+    align-items: flex-start;
+    gap: 0.6rem;
+    /* Espace entre input et bouton */
+    width: 100%;
+    max-width: 280px;
+}
+
+/* Champ email du footer */
+.footer-newsletter input {
+    width: 100%;
+    padding: 0.6rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: white;
+    color: #333;
+    font-size: 1rem;
+}
+
+/* Texte placeholder de input email */
+.footer-newsletter input::placeholder {
+    color: #999;
+    /* Gris clair */
+}
+
+/* Bouton abonner */
+.footer-newsletter button {
+    padding: 0.6rem 1rem;
+    background-color: #007BFF;
+    /* Bleu */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    /* Centre icone et texte */
+    gap: 0.4rem;
+    /* Espace entre icone et texte */
+    transition: background-color 0.3s;
+}
+
+/* Bouton au survol */
+.footer-newsletter button:hover {
+    background-color: #0056b3;
+    /* Bleu plus fonce */
+}
+
+/* Container des icones de reseaux sociaux */
+.footer-social .social-icons {
+    display: flex;
+    gap: 1rem;
+    /* Espace entre chaque icone */
+    margin-top: 0.5rem;
+}
+
+/* Chaque icone de reseau social */
+.footer-social .social-icons a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    /* Largeur fixe */
+    height: 36px;
+    /* Hauteur fixe pour cercle */
+    border-radius: 50%;
+    /* Forme circulaire */
+    background-color: #333;
+    /* Fond gris fonce */
+    color: white;
+    font-size: 1.1rem;
+    text-decoration: none;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+/* Icone au survol */
+.footer-social .social-icons a:hover {
+    background-color: #007BFF;
+    /* Change en bleu */
+    transform: scale(1.1);
+    /* Agrandit de 10 pourcent */
+}
+
+/* Copyright en bas du footer */
+.footer-bottom {
+    text-align: center;
+    padding-top: 1rem;
+    border-top: 1px solid #e0e0e0;
+    /* Ligne de separation */
+    color: #777;
+    /* Gris clair */
+    font-size: 0.9rem;
+}
+
+/* 
+   7. RESPONSIVE - ADAPTATION MOBILE*/
+
+/*SMARTPHONE */
+@media (max-width: 768px) {
+
+    /* Cartes etudiants empilees verticalement */
+    .student-card {
+        flex-direction: column;
+        /* Empile info et galerie */
+        text-align: center;
+    }
+
+    /* Galerie prend toute la largeur */
+    .student-gallery {
+        max-width: 100%;
+    }
+
+    /* Page contact empile adresse et carte */
+    .contact-top {
+        flex-direction: column;
+    }
+
+    /* Footer empile newsletter et reseaux sociaux */
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    /* Centre le formulaire newsletter */
+    .footer-newsletter form {
+        align-items: center;
+    }
+
+    /* Limite la largeur de input email */
+    .footer-newsletter input {
+        max-width: 250px;
+    }
+}
+
+/* TABLETTE ET DESKTOP avec 768px et plus */
+@media (min-width: 768px) {
+
+    /* Page projets avec 2 colonnes */
+    #projet {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        /* 2 colonnes egales */
+        gap: 2rem;
+        padding: 0 2rem;
+    }
+
+    /* Titre prend les 2 colonnes */
+    #projet h1 {
+        grid-column: 1 / -1;
+        /* Etend sur toutes les colonnes */
+    }
+}
+
+/* GRAND ECRAN avec 1024px et plus */
+@media (min-width: 1024px) {
+
+    /* Page projets avec 3 colonnes */
+    #projet {
+        grid-template-columns: repeat(3, 1fr);
+        /* 3 colonnes egales */
+    }
+}
+
+/* GALERIE SIMPLE D IMAGES*/
+
+/* Container principal de la galerie */
+.simple-gallery {
+    display: flex;
+    /* Active Flexbox pour aligner les images horizontalement */
+
+    flex-wrap: wrap;
+    /* Permet aux images de passer a la ligne automatiquement */
+
+    gap: 15px;
+    /* Espace de 15px entre chaque image horizontalement et verticalement */
+
+    justify-content: center;
+    /* Centre toutes les images horizontalement dans le container */
+
+    padding: 20px;
+    /* Espace interieur de 20px autour de la galerie */
+
+}
+
+/* Chaque image dans la galerie */
+.simple-gallery img {
+    width: 200px;
+    /* Largeur fixe de 200 pixels pour chaque image */
+
+    height: 200px;
+    /* Hauteur fixe de 200 pixels cree un carre parfait */
+
+    object-fit: cover;
+    /* Recadre image pour remplir le carre sans deformation */
+
+    border-radius: 8px;
+    /* Coins arrondis de 8 pixels pour un style moderne */
+}
+
+
+.messagemerci {
+    width: 80%;
+    max-width: 600px;
+    height: 120px;
+    margin: 40px auto;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+.student-gallery:hover {
+    transform: scale(1.02);
+    opacity: 0.8;
+    transition: 0.3s;
+}
+
+.logo:hover {
+    transform: scale(1.02);
+    opacity: 0.8;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.albumGalerie {
+    display: none;
+    /* masquer la gallerie*/
+
+}
+
+.albumGalerie:target {
+    display: block;
+    /*fficher si l'id est taguer */
+}
+
+.albumGalerie img {
+    /*declaration pour modifier l'affichage ecran des photos*/
+    margin: 0 10px;
+    border-radius: 10px;
+    width: 200px;
+    height: auto;
+}
+
+.albumGalerie img:hover {
+    /*effet survol*/
+    transform: scale(1.05);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.albumGalerie {
+    /*alignement et controle de la marge*/
+    text-align: center;
+    margin: 20px 0;
+}
+
+:root {
+    /* Couleur blanche translucide pour les fonds */
+    --white: rgba(255, 255, 255, 0.8);
+    /* Couleur texte principale (blanche) */
+    --text-color: #fff;
+}
+
+:root {
+    --white: rgba(255, 255, 255, 0.8);
+    --black: rgba(0, 0, 0, 0.8);
+    --text-color: #222;
+    /* texte légèrement foncé pour fond clair */
+}
